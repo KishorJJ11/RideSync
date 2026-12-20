@@ -1,0 +1,11 @@
+﻿# Compiled & Maven build files
+*.class
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Database credentials (never push passwords)
+src/main/resources/db.properties
